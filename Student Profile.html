@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Profile</title>
+
+    <style>
+        
+        body {
+            background-color: lightgray;
+            font-family: Arial;
+            text-align: center;
+        }
+
+        header {
+            background-color: navy;
+            color: white;
+            padding: 15px;
+        }
+
+        /* Inline display */
+        nav a {
+            color: white;
+            display: inline;
+            margin: 10px;
+        }
+
+        /* Class selector */
+        .profile {
+            background-color: white;
+            width: 300px;
+            height: 450px;
+            padding: 20px;
+            border: 2px solid black;
+            margin: 30px auto;
+        }
+
+        /* ID selector */
+        #name {
+            color: blue;
+            font-size: 24px;
+        }
+
+        img {
+            border: 2px solid black;
+        }
+
+        /* Block display */
+        .skills {
+            display: block;
+            color: green;
+        }
+
+        /* Inline-block display */
+        .goal {
+            display: inline-block;
+            background-color: lightblue;
+            padding: 5px;
+            margin: 5px;
+        }
+
+        footer {
+            background-color: navy;
+            color: white;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Student Profile</h1>
+
+        <nav>
+            <a href="#profile">Profile</a>
+            <a href="#skills">Skills</a>
+            <a href="#goals">Goals</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="profile" id="profile">
+
+            <img src="Pic.jpeg"
+                 alt="Student Image"
+                 width="150"
+                 height="150"
+                 title="Student Photo">
+
+            <h2 id="name">Rishi Mishra</h2>
+
+            <h3>BTech DS Student</h3>
+
+            <p>
+                I am a student and a content creator who loves learning, travelling and creating new & unique things.
+            </p>
+
+            <h3 id="skills">My Skills</h3>
+
+            <ul>
+                <li class="skills">HTML</li>
+                <li class="skills">CSS</li>
+                <li class="skills">Video Editing</li>
+                <li class="skills">Cinematography</li>
+            </ul>
+
+            <h3 id="goals">My Career Goals</h3>
+
+            <ol>
+                <li class="goal">Learn HTML</li>
+                <li class="goal">Learn CSS</li>
+                <li class="goal">Master Creation</li>
+                <li class="goal">Become a successful person</li>
+            </ol>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Student Profile</p>
+    </footer>
+
+</body>
+</html>
